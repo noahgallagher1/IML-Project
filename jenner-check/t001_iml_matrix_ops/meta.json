@@ -1,0 +1,1 @@
+{"bundle":"t001_iml_matrix_ops","source_file":"iml_project.sas","source_blob_sha":"d792c0ad4c0cc21b74bbd106d05ddb12ad1bf03f","source_commit":"839c86a03ba7b4e0e57714e8d08bd2fad2f00ab9","notes":"PROC IML matrix exercises (det, inv, transpose, product, scalar multiple); script is byte-identical to upstream, no data needed; autoexec caps obs at 100."}

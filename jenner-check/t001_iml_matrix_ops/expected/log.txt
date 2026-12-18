@@ -1,0 +1,41 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* IML Project by Noah Gallagher */
+5          /* IML = Interactive Matrix Language */
+6          /*                       | 1 2 3 |  */
+7          /* Consider the matrix A=| 4 5 6 |. */
+8          /*                       | 7 8 1 |  */
+9
+10         proc iml;
+11         A={1 2 3, 4 5 6, 7 8 1};
+12
+13         /*(a) Compute the determinant of A.*/
+14         d=det(A);
+15         print(d);
+16
+17         /*(b) Compute the inverse of A.*/
+18         A_inv=inv(A);
+19         print(A_inv);
+20
+21         /*(c) Compute the transposed matrix A'*/
+22         A_tr=t(A);
+23         print(A_tr);
+24
+25         /*(d) Consider vector v=[1 -1 2] and let B be a 3x3 unity matrix. Compute
+26         v(A+B)^{-1}A'Bv'.*/
+27         B={1 1 1, 1 1 1, 1 1 1};
+28         v={1 -1 2};
+29         Result=v*inv(A+B)*t(A)*B*t(v);
+30         print Result;
+31
+32         /*(e) Increasing all entries in matrix A by 2 */
+33         A_new=2*A;
+34         print A_new;
+
+NOTE: PROCEDURE IML used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
